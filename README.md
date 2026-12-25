@@ -1,1 +1,1 @@
-# colab-practice
+Practice repo
